@@ -3,7 +3,7 @@
 # Example question: Can genes associated with "Resisting Cell Death" predict lung cancer type (LUAD vs. LUSC)?
 # Modify this script based on your own project question (cancer type(s), hallmark, and outcome of interest)
 
-#%% Import required packages
+#Import required packages
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split, cross_val_score, GridSearchCV
